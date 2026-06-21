@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Loopmi — Demo</title>
+<style>
+  *{box-sizing:border-box;margin:0;}
+  body{font-family:system-ui,-apple-system,'Segoe UI',sans-serif;background:#020617;color:#f8fafc;min-height:100vh;display:flex;align-items:center;justify-content:center;padding:40px;}
+  .wrap{max-width:760px;width:100%;}
+  .head{display:flex;align-items:center;gap:14px;margin-bottom:8px;}
+  .mark{width:44px;height:44px;border-radius:12px;background:linear-gradient(135deg,#d9ff4a,#a3e635);display:flex;align-items:center;justify-content:center;color:#020617;font-weight:900;font-size:22px;box-shadow:0 0 22px rgba(199,255,25,.3);}
+  h1{font-size:26px;letter-spacing:-.02em;}
+  p.sub{color:#94a3b8;margin:6px 0 32px;font-size:15px;}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;}
+  a.card{display:block;text-decoration:none;padding:22px;border-radius:16px;border:1px solid rgba(255,255,255,.1);background:rgba(8,15,25,.7);transition:border-color .15s,box-shadow .15s,transform .15s;}
+  a.card:hover{border-color:rgba(199,255,25,.35);box-shadow:0 0 30px rgba(199,255,25,.1);transform:translateY(-2px);}
+  .k{font-size:11px;text-transform:uppercase;letter-spacing:.14em;color:#c7ff19;font-weight:700;}
+  .t{font-size:18px;font-weight:600;margin:8px 0 4px;letter-spacing:-.01em;}
+  .d{font-size:13px;color:#94a3b8;line-height:1.5;}
+  footer{margin-top:32px;font-size:12px;color:#475569;}
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="head">
+      <div class="mark">L</div>
+      <h1>Loopmi</h1>
+    </div>
+    <p class="sub">AI Agents for customer conversations — LINE OA &amp; Web Chat. Demo screens below.</p>
+    <div class="grid">
+      <a class="card" href="loopmi-landing.html">
+        <div class="k">Marketing</div>
+        <div class="t">Landing page</div>
+        <div class="d">Hero, mascot, features &amp; pricing.</div>
+      </a>
+      <a class="card" href="loopmi-app.html">
+        <div class="k">Product</div>
+        <div class="t">App console</div>
+        <div class="d">Dashboard + live inbox.</div>
+      </a>
+      <a class="card" href="loopmi-login.html">
+        <div class="k">Auth</div>
+        <div class="t">Login</div>
+        <div class="d">Split brand panel + form.</div>
+      </a>
+    </div>
+    <footer>© 2026 Loopmi · mimoth.com</footer>
+  </div>
+</body>
+</html>
